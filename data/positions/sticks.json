@@ -1,15 +1,15 @@
 {
   "as_of": "2026-11-30",
   "cash": 12799.967078,
-  "equity_estimate": 10246.787077694824,
-  "last_run_id": "2026-11-30_sticks_live",
+  "equity_estimate": 10265.457129269531,
+  "last_run_id": "2026-12-02_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
       "avg_cost": 15.838905,
       "entry_date": "2026-11-12",
-      "last_price": 14.6,
+      "last_price": 14.58,
       "shares": -64,
       "strategy": "sticks",
       "ticker": "TTD"
@@ -17,7 +17,7 @@
     {
       "avg_cost": 226.881065,
       "entry_date": "2026-11-17",
-      "last_price": 208.509995,
+      "last_price": 206.949997,
       "shares": -4,
       "strategy": "sticks",
       "ticker": "MOH"
@@ -25,7 +25,7 @@
     {
       "avg_cost": 93.274658,
       "entry_date": "2026-11-19",
-      "last_price": 94.099998,
+      "last_price": 94.970001,
       "shares": -11,
       "strategy": "sticks",
       "ticker": "AKAM"
@@ -33,7 +33,7 @@
     {
       "avg_cost": 362.685944,
       "entry_date": "2026-11-19",
-      "last_price": 324.299988,
+      "last_price": 340.359985,
       "shares": -2,
       "strategy": "sticks",
       "ticker": "AVGO"
@@ -41,7 +41,7 @@
     {
       "avg_cost": 237.208837,
       "entry_date": "2026-11-20",
-      "last_price": 235.240005,
+      "last_price": 239.25,
       "shares": -4,
       "strategy": "sticks",
       "ticker": "CRWD"
@@ -49,7 +49,7 @@
     {
       "avg_cost": 153.1071,
       "entry_date": "2026-11-20",
-      "last_price": 164.059998,
+      "last_price": 165.550003,
       "shares": 6,
       "strategy": "sticks",
       "ticker": "EPAM"
@@ -57,7 +57,7 @@
     {
       "avg_cost": 434.594012,
       "entry_date": "2026-11-30",
-      "last_price": 427.779999,
+      "last_price": 457.75,
       "shares": 2,
       "strategy": "sticks",
       "ticker": "AMD"
