@@ -1,55 +1,31 @@
 {
-  "as_of": "2026-11-30",
-  "cash": 12799.967078,
-  "equity_estimate": 10265.457129269531,
-  "last_run_id": "2026-12-02_sticks_live",
+  "as_of": "2026-12-03",
+  "cash": 7627.796518,
+  "equity_estimate": 10307.726640375487,
+  "last_run_id": "2026-12-03_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
-      "avg_cost": 15.838905,
-      "entry_date": "2026-11-12",
-      "last_price": 14.58,
-      "shares": -64,
-      "strategy": "sticks",
-      "ticker": "TTD"
-    },
-    {
       "avg_cost": 226.881065,
       "entry_date": "2026-11-17",
-      "last_price": 206.949997,
+      "last_price": 210.080002,
       "shares": -4,
       "strategy": "sticks",
       "ticker": "MOH"
     },
     {
-      "avg_cost": 93.274658,
-      "entry_date": "2026-11-19",
-      "last_price": 94.970001,
-      "shares": -11,
-      "strategy": "sticks",
-      "ticker": "AKAM"
-    },
-    {
       "avg_cost": 362.685944,
       "entry_date": "2026-11-19",
-      "last_price": 340.359985,
+      "last_price": 344.079987,
       "shares": -2,
       "strategy": "sticks",
       "ticker": "AVGO"
     },
     {
-      "avg_cost": 237.208837,
-      "entry_date": "2026-11-20",
-      "last_price": 239.25,
-      "shares": -4,
-      "strategy": "sticks",
-      "ticker": "CRWD"
-    },
-    {
       "avg_cost": 153.1071,
       "entry_date": "2026-11-20",
-      "last_price": 165.550003,
+      "last_price": 166.570007,
       "shares": 6,
       "strategy": "sticks",
       "ticker": "EPAM"
@@ -57,10 +33,42 @@
     {
       "avg_cost": 434.594012,
       "entry_date": "2026-11-30",
-      "last_price": 457.75,
+      "last_price": 490.429993,
       "shares": 2,
       "strategy": "sticks",
       "ticker": "AMD"
+    },
+    {
+      "avg_cost": 190.012921,
+      "entry_date": "2026-12-03",
+      "last_price": 192.949997,
+      "shares": 5,
+      "strategy": "sticks",
+      "ticker": "WSM"
+    },
+    {
+      "avg_cost": 93.795614,
+      "entry_date": "2026-12-03",
+      "last_price": 101.120003,
+      "shares": 11,
+      "strategy": "sticks",
+      "ticker": "SNDK"
+    },
+    {
+      "avg_cost": 365.194197,
+      "entry_date": "2026-12-03",
+      "last_price": 376.179993,
+      "shares": -2,
+      "strategy": "sticks",
+      "ticker": "DELL"
+    },
+    {
+      "avg_cost": 146.272317,
+      "entry_date": "2026-12-03",
+      "last_price": 150.570007,
+      "shares": 6,
+      "strategy": "sticks",
+      "ticker": "NVDA"
     }
   ]
 }
