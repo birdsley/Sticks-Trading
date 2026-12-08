@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-04",
-  "cash": 7895.76469,
-  "equity_estimate": 10211.894778806152,
-  "last_run_id": "2026-12-04_sticks_live",
+  "as_of": "2026-12-07",
+  "cash": 9523.782021,
+  "equity_estimate": 10083.321937992188,
+  "last_run_id": "2026-12-07_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
       "avg_cost": 362.685944,
       "entry_date": "2026-11-19",
-      "last_price": 317.179993,
+      "last_price": 310.220001,
       "shares": -2,
       "strategy": "sticks",
       "ticker": "AVGO"
@@ -17,7 +17,7 @@
     {
       "avg_cost": 153.1071,
       "entry_date": "2026-11-20",
-      "last_price": 165.520004,
+      "last_price": 165.039993,
       "shares": 6,
       "strategy": "sticks",
       "ticker": "EPAM"
@@ -25,7 +25,7 @@
     {
       "avg_cost": 434.594012,
       "entry_date": "2026-11-30",
-      "last_price": 451.140015,
+      "last_price": 428.690002,
       "shares": 2,
       "strategy": "sticks",
       "ticker": "AMD"
@@ -33,7 +33,7 @@
     {
       "avg_cost": 190.012921,
       "entry_date": "2026-12-03",
-      "last_price": 193.320007,
+      "last_price": 188.979996,
       "shares": 5,
       "strategy": "sticks",
       "ticker": "WSM"
@@ -41,34 +41,34 @@
     {
       "avg_cost": 93.795614,
       "entry_date": "2026-12-03",
-      "last_price": 102.459999,
+      "last_price": 90.830002,
       "shares": 11,
       "strategy": "sticks",
       "ticker": "SNDK"
     },
     {
-      "avg_cost": 146.272317,
-      "entry_date": "2026-12-03",
-      "last_price": 138.809998,
-      "shares": 6,
-      "strategy": "sticks",
-      "ticker": "NVDA"
-    },
-    {
       "avg_cost": 270.795296,
       "entry_date": "2026-12-04",
-      "last_price": 267.309998,
+      "last_price": 245.470001,
       "shares": -3,
       "strategy": "sticks",
       "ticker": "CRWD"
     },
     {
-      "avg_cost": 171.050179,
-      "entry_date": "2026-12-04",
-      "last_price": 178.25,
-      "shares": -6,
+      "avg_cost": 473.948003,
+      "entry_date": "2026-12-07",
+      "last_price": 455.140015,
+      "shares": -2,
       "strategy": "sticks",
-      "ticker": "FTNT"
+      "ticker": "PANW"
+    },
+    {
+      "avg_cost": 109.193508,
+      "entry_date": "2026-12-07",
+      "last_price": 107.220001,
+      "shares": -9,
+      "strategy": "sticks",
+      "ticker": "AKAM"
     }
   ]
 }
