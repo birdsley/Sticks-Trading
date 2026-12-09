@@ -1,31 +1,23 @@
 {
-  "as_of": "2026-11-24",
-  "cash": 113.937717,
-  "equity_estimate": 10168.824721613877,
-  "last_run_id": "2026-12-07_markowitz_live",
+  "as_of": "2026-12-08",
+  "cash": 342.625766,
+  "equity_estimate": 10173.952743968215,
+  "last_run_id": "2026-12-08_markowitz_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
       "avg_cost": 81.817783,
       "entry_date": "2026-06-03",
-      "last_price": 64.760002,
+      "last_price": 64.339996,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "ADM"
     },
     {
-      "avg_cost": 14.356184,
-      "entry_date": "2026-06-03",
-      "last_price": 15.04,
-      "shares": 5,
-      "strategy": "markowitz",
-      "ticker": "AES"
-    },
-    {
       "avg_cost": 38.292545,
       "entry_date": "2026-06-03",
-      "last_price": 44.369999,
+      "last_price": 44.689999,
       "shares": 12,
       "strategy": "markowitz",
       "ticker": "APA"
@@ -33,7 +25,7 @@
     {
       "avg_cost": 74.125047,
       "entry_date": "2026-06-03",
-      "last_price": 76.150002,
+      "last_price": 76.949997,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "APH"
@@ -41,7 +33,7 @@
     {
       "avg_cost": 31.534518,
       "entry_date": "2026-06-03",
-      "last_price": 33.599998,
+      "last_price": 33.540001,
       "shares": 7,
       "strategy": "markowitz",
       "ticker": "BEN"
@@ -49,7 +41,7 @@
     {
       "avg_cost": 63.725447,
       "entry_date": "2026-06-03",
-      "last_price": 47.68,
+      "last_price": 48.16,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "BKR"
@@ -57,7 +49,7 @@
     {
       "avg_cost": 91.881771,
       "entry_date": "2026-06-03",
-      "last_price": 81.589996,
+      "last_price": 82.290001,
       "shares": 4,
       "strategy": "markowitz",
       "ticker": "CL=F"
@@ -65,7 +57,7 @@
     {
       "avg_cost": 46.00632,
       "entry_date": "2026-06-03",
-      "last_price": 51.68,
+      "last_price": 50.779999,
       "shares": 2,
       "strategy": "markowitz",
       "ticker": "CSX"
@@ -73,7 +65,7 @@
     {
       "avg_cost": 32.557686,
       "entry_date": "2026-06-03",
-      "last_price": 28.77,
+      "last_price": 28.360001,
       "shares": 10,
       "strategy": "markowitz",
       "ticker": "DOW"
@@ -81,7 +73,7 @@
     {
       "avg_cost": 46.808337,
       "entry_date": "2026-06-03",
-      "last_price": 43.310001,
+      "last_price": 43.380001,
       "shares": 4,
       "strategy": "markowitz",
       "ticker": "DVN"
@@ -89,7 +81,7 @@
     {
       "avg_cost": 205.08772,
       "entry_date": "2026-06-03",
-      "last_price": 276.299988,
+      "last_price": 275.380005,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "ERIE"
@@ -97,7 +89,7 @@
     {
       "avg_cost": 15.659661,
       "entry_date": "2026-06-03",
-      "last_price": 12.11,
+      "last_price": 11.79,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "F"
@@ -105,7 +97,7 @@
     {
       "avg_cost": 71.372435,
       "entry_date": "2026-06-03",
-      "last_price": 52.540001,
+      "last_price": 52.810001,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "FCX"
@@ -113,7 +105,7 @@
     {
       "avg_cost": 39.962616,
       "entry_date": "2026-06-03",
-      "last_price": 31.290001,
+      "last_price": 31.540001,
       "shares": 4,
       "strategy": "markowitz",
       "ticker": "HAL"
@@ -121,7 +113,7 @@
     {
       "avg_cost": 53.399962,
       "entry_date": "2026-06-03",
-      "last_price": 43.970001,
+      "last_price": 47.18,
       "shares": 14,
       "strategy": "markowitz",
       "ticker": "HPE"
@@ -129,7 +121,7 @@
     {
       "avg_cost": 22.90655,
       "entry_date": "2026-06-03",
-      "last_price": 25.85,
+      "last_price": 26.040001,
       "shares": 13,
       "strategy": "markowitz",
       "ticker": "HST"
@@ -137,7 +129,7 @@
     {
       "avg_cost": 91.079711,
       "entry_date": "2026-06-03",
-      "last_price": 55.639999,
+      "last_price": 55.349998,
       "shares": 5,
       "strategy": "markowitz",
       "ticker": "INTC"
@@ -145,7 +137,7 @@
     {
       "avg_cost": 26.666298,
       "entry_date": "2026-06-03",
-      "last_price": 28.610001,
+      "last_price": 28.809999,
       "shares": 5,
       "strategy": "markowitz",
       "ticker": "IVZ"
@@ -153,15 +145,15 @@
     {
       "avg_cost": 20.835171,
       "entry_date": "2026-06-03",
-      "last_price": 19.049999,
-      "shares": 6,
+      "last_price": 19.27,
+      "shares": 1,
       "strategy": "markowitz",
       "ticker": "KEY"
     },
     {
       "avg_cost": 48.113658,
       "entry_date": "2026-06-03",
-      "last_price": 32.849998,
+      "last_price": 33.709999,
       "shares": 2,
       "strategy": "markowitz",
       "ticker": "MGM"
@@ -169,7 +161,7 @@
     {
       "avg_cost": 3.099586,
       "entry_date": "2026-06-03",
-      "last_price": 3.477,
+      "last_price": 3.607,
       "shares": 21,
       "strategy": "markowitz",
       "ticker": "NG=F"
@@ -177,7 +169,7 @@
     {
       "avg_cost": 59.641014,
       "entry_date": "2026-06-03",
-      "last_price": 54.560001,
+      "last_price": 54.419998,
       "shares": 4,
       "strategy": "markowitz",
       "ticker": "OXY"
@@ -185,15 +177,15 @@
     {
       "avg_cost": 144.841318,
       "entry_date": "2026-06-03",
-      "last_price": 134.380005,
-      "shares": 3,
+      "last_price": 137.600006,
+      "shares": 2,
       "strategy": "markowitz",
       "ticker": "PODD"
     },
     {
       "avg_cost": 27.530242,
       "entry_date": "2026-06-03",
-      "last_price": 26.200001,
+      "last_price": 26.07,
       "shares": 3,
       "strategy": "markowitz",
       "ticker": "RF"
@@ -201,7 +193,7 @@
     {
       "avg_cost": 55.106154,
       "entry_date": "2026-06-03",
-      "last_price": 47.349998,
+      "last_price": 48.119999,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "SLB"
@@ -209,7 +201,7 @@
     {
       "avg_cost": 217.1519,
       "entry_date": "2026-06-03",
-      "last_price": 90.830002,
+      "last_price": 89.599998,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "SNDK"
@@ -217,7 +209,7 @@
     {
       "avg_cost": 141.736998,
       "entry_date": "2026-06-03",
-      "last_price": 180.440002,
+      "last_price": 174.910004,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "UHS"
@@ -225,7 +217,7 @@
     {
       "avg_cost": 16.249923,
       "entry_date": "2026-06-03",
-      "last_price": 20.5,
+      "last_price": 20.209999,
       "shares": 31,
       "strategy": "markowitz",
       "ticker": "VTRS"
@@ -233,7 +225,7 @@
     {
       "avg_cost": 69.371659,
       "entry_date": "2026-06-09",
-      "last_price": 63.880001,
+      "last_price": 63.450001,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "EIX"
@@ -241,7 +233,7 @@
     {
       "avg_cost": 44.992982,
       "entry_date": "2026-06-09",
-      "last_price": 47.029999,
+      "last_price": 46.700001,
       "shares": 2,
       "strategy": "markowitz",
       "ticker": "FE"
@@ -249,7 +241,7 @@
     {
       "avg_cost": 56.406123,
       "entry_date": "2026-06-09",
-      "last_price": 258.390015,
+      "last_price": 256.679993,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "MRNA"
@@ -257,7 +249,7 @@
     {
       "avg_cost": 30.218319,
       "entry_date": "2026-06-16",
-      "last_price": 28.42,
+      "last_price": 29.01,
       "shares": 3,
       "strategy": "markowitz",
       "ticker": "CCL"
@@ -265,7 +257,7 @@
     {
       "avg_cost": 66.067919,
       "entry_date": "2026-06-16",
-      "last_price": 58.349998,
+      "last_price": 58.529999,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "CFG"
@@ -273,7 +265,7 @@
     {
       "avg_cost": 84.711543,
       "entry_date": "2026-06-16",
-      "last_price": 80.610001,
+      "last_price": 79.440002,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "DAL"
@@ -281,7 +273,7 @@
     {
       "avg_cost": 43.497463,
       "entry_date": "2026-06-16",
-      "last_price": 45.459999,
+      "last_price": 44.110001,
       "shares": 7,
       "strategy": "markowitz",
       "ticker": "LUV"
@@ -289,23 +281,23 @@
     {
       "avg_cost": 16.505384,
       "entry_date": "2026-06-16",
-      "last_price": 14.36,
-      "shares": 7,
+      "last_price": 14.3,
+      "shares": 1,
       "strategy": "markowitz",
       "ticker": "PCG"
     },
     {
-      "avg_cost": 21.091872,
+      "avg_cost": 20.73735,
       "entry_date": "2026-06-30",
-      "last_price": 20.33,
-      "shares": 5,
+      "last_price": 20.129999,
+      "shares": 9,
       "strategy": "markowitz",
       "ticker": "DOC"
     },
     {
       "avg_cost": 48.368834,
       "entry_date": "2026-06-30",
-      "last_price": 45.189999,
+      "last_price": 43.91,
       "shares": 2,
       "strategy": "markowitz",
       "ticker": "MNST"
@@ -313,7 +305,7 @@
     {
       "avg_cost": 87.982332,
       "entry_date": "2026-06-30",
-      "last_price": 89.849998,
+      "last_price": 89.629997,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "VTR"
@@ -321,7 +313,7 @@
     {
       "avg_cost": 108.868315,
       "entry_date": "2026-07-07",
-      "last_price": 89.379997,
+      "last_price": 88.389999,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "BG"
@@ -329,7 +321,7 @@
     {
       "avg_cost": 68.060943,
       "entry_date": "2026-07-14",
-      "last_price": 62.650002,
+      "last_price": 61.529999,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "CNC"
@@ -337,7 +329,7 @@
     {
       "avg_cost": 12.742637,
       "entry_date": "2026-07-21",
-      "last_price": 8.01,
+      "last_price": 7.78,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "CTVA"
@@ -345,7 +337,7 @@
     {
       "avg_cost": 63.858768,
       "entry_date": "2026-07-28",
-      "last_price": 64.690002,
+      "last_price": 62.080002,
       "shares": 2,
       "strategy": "markowitz",
       "ticker": "BMY"
@@ -353,23 +345,23 @@
     {
       "avg_cost": 87.490397,
       "entry_date": "2026-07-28",
-      "last_price": 84.349998,
+      "last_price": 83.709999,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "GM"
     },
     {
-      "avg_cost": 26.818481,
+      "avg_cost": 26.843948,
       "entry_date": "2026-08-04",
-      "last_price": 26.98,
-      "shares": 10,
+      "last_price": 26.24,
+      "shares": 13,
       "strategy": "markowitz",
       "ticker": "BAX"
     },
     {
       "avg_cost": 119.162927,
       "entry_date": "2026-08-11",
-      "last_price": 117.760002,
+      "last_price": 116.580002,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "CF"
@@ -377,7 +369,7 @@
     {
       "avg_cost": 29.434738,
       "entry_date": "2026-08-11",
-      "last_price": 31.23,
+      "last_price": 31.190001,
       "shares": 3,
       "strategy": "markowitz",
       "ticker": "HPQ"
@@ -385,7 +377,7 @@
     {
       "avg_cost": 50.872423,
       "entry_date": "2026-08-11",
-      "last_price": 52.950001,
+      "last_price": 51.099998,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "LW"
@@ -393,7 +385,7 @@
     {
       "avg_cost": 62.701935,
       "entry_date": "2026-08-11",
-      "last_price": 53.380001,
+      "last_price": 53.040001,
       "shares": 3,
       "strategy": "markowitz",
       "ticker": "LYB"
@@ -401,7 +393,7 @@
     {
       "avg_cost": 17.846026,
       "entry_date": "2026-08-18",
-      "last_price": 14.06,
+      "last_price": 14.03,
       "shares": 5,
       "strategy": "markowitz",
       "ticker": "HBAN"
@@ -409,7 +401,7 @@
     {
       "avg_cost": 32.484575,
       "entry_date": "2026-08-18",
-      "last_price": 33.029999,
+      "last_price": 33.27,
       "shares": 5,
       "strategy": "markowitz",
       "ticker": "KMI"
@@ -417,7 +409,7 @@
     {
       "avg_cost": 47.86157,
       "entry_date": "2026-08-18",
-      "last_price": 48.720001,
+      "last_price": 49.029999,
       "shares": 3,
       "strategy": "markowitz",
       "ticker": "VZ"
@@ -425,7 +417,7 @@
     {
       "avg_cost": 27.537469,
       "entry_date": "2026-08-25",
-      "last_price": 28.92,
+      "last_price": 28.73,
       "shares": 4,
       "strategy": "markowitz",
       "ticker": "PFE"
@@ -433,7 +425,7 @@
     {
       "avg_cost": 133.632011,
       "entry_date": "2026-09-01",
-      "last_price": 137.270004,
+      "last_price": 136.869995,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "TJX"
@@ -441,7 +433,7 @@
     {
       "avg_cost": 117.952512,
       "entry_date": "2026-09-22",
-      "last_price": 107.220001,
+      "last_price": 113.620003,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "AKAM"
@@ -449,7 +441,7 @@
     {
       "avg_cost": 43.30457,
       "entry_date": "2026-09-22",
-      "last_price": 42.09,
+      "last_price": 42.610001,
       "shares": 2,
       "strategy": "markowitz",
       "ticker": "MTCH"
@@ -457,7 +449,7 @@
     {
       "avg_cost": 103.568139,
       "entry_date": "2026-09-22",
-      "last_price": 98.690002,
+      "last_price": 97.07,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "NRG"
@@ -465,7 +457,7 @@
     {
       "avg_cost": 86.960832,
       "entry_date": "2026-10-06",
-      "last_price": 63.939999,
+      "last_price": 62.220001,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "ON"
@@ -473,7 +465,7 @@
     {
       "avg_cost": 29.640735,
       "entry_date": "2026-11-03",
-      "last_price": 29.73,
+      "last_price": 29.23,
       "shares": 3,
       "strategy": "markowitz",
       "ticker": "BF-B"
@@ -481,7 +473,7 @@
     {
       "avg_cost": 35.334718,
       "entry_date": "2026-11-03",
-      "last_price": 34.779999,
+      "last_price": 34.59,
       "shares": 3,
       "strategy": "markowitz",
       "ticker": "KDP"
@@ -489,7 +481,7 @@
     {
       "avg_cost": 24.977471,
       "entry_date": "2026-11-03",
-      "last_price": 25.209999,
+      "last_price": 25.290001,
       "shares": 6,
       "strategy": "markowitz",
       "ticker": "KIM"
@@ -497,7 +489,7 @@
     {
       "avg_cost": 76.533539,
       "entry_date": "2026-11-03",
-      "last_price": 79.220001,
+      "last_price": 78.949997,
       "shares": 2,
       "strategy": "markowitz",
       "ticker": "MO"
@@ -505,7 +497,7 @@
     {
       "avg_cost": 54.498121,
       "entry_date": "2026-11-10",
-      "last_price": 53.040001,
+      "last_price": 52.889999,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "FAST"
@@ -513,7 +505,7 @@
     {
       "avg_cost": 131.762167,
       "entry_date": "2026-11-17",
-      "last_price": 125.169998,
+      "last_price": 123.099998,
       "shares": 1,
       "strategy": "markowitz",
       "ticker": "TPR"
@@ -529,7 +521,7 @@
     {
       "avg_cost": 36.305395,
       "entry_date": "2026-11-24",
-      "last_price": 38.459999,
+      "last_price": 38.150002,
       "shares": 3,
       "strategy": "markowitz",
       "ticker": "CMG"
