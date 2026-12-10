@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-08",
-  "cash": 10770.829485,
-  "equity_estimate": 9971.009485305176,
-  "last_run_id": "2026-12-08_sticks_live",
+  "as_of": "2026-12-09",
+  "cash": 11309.488954,
+  "equity_estimate": 10112.938945226197,
+  "last_run_id": "2026-12-09_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
       "avg_cost": 270.795296,
       "entry_date": "2026-12-04",
-      "last_price": 257.230011,
+      "last_price": 246.369995,
       "shares": -3,
       "strategy": "sticks",
       "ticker": "CRWD"
@@ -17,31 +17,15 @@
     {
       "avg_cost": 473.948003,
       "entry_date": "2026-12-07",
-      "last_price": 471.109985,
+      "last_price": 455.869995,
       "shares": -2,
       "strategy": "sticks",
       "ticker": "PANW"
     },
     {
-      "avg_cost": 109.193508,
-      "entry_date": "2026-12-07",
-      "last_price": 113.620003,
-      "shares": -9,
-      "strategy": "sticks",
-      "ticker": "AKAM"
-    },
-    {
-      "avg_cost": 111.901617,
-      "entry_date": "2026-12-08",
-      "last_price": 117.010002,
-      "shares": -9,
-      "strategy": "sticks",
-      "ticker": "CSCO"
-    },
-    {
       "avg_cost": 34.584193,
       "entry_date": "2026-12-08",
-      "last_price": 34.970001,
+      "last_price": 35.09,
       "shares": 28,
       "strategy": "sticks",
       "ticker": "TSCO"
@@ -49,7 +33,7 @@
     {
       "avg_cost": 28.559979,
       "entry_date": "2026-12-08",
-      "last_price": 29.68,
+      "last_price": 30.58,
       "shares": 35,
       "strategy": "sticks",
       "ticker": "CPRT"
@@ -57,10 +41,34 @@
     {
       "avg_cost": 95.346695,
       "entry_date": "2026-12-08",
-      "last_price": 97.18,
+      "last_price": 99.349998,
       "shares": 10,
       "strategy": "sticks",
       "ticker": "ORCL"
+    },
+    {
+      "avg_cost": 180.89329,
+      "entry_date": "2026-12-09",
+      "last_price": 175.809998,
+      "shares": -5,
+      "strategy": "sticks",
+      "ticker": "FTNT"
+    },
+    {
+      "avg_cost": 409.323258,
+      "entry_date": "2026-12-09",
+      "last_price": 401.309998,
+      "shares": -2,
+      "strategy": "sticks",
+      "ticker": "FFIV"
+    },
+    {
+      "avg_cost": 176.426418,
+      "entry_date": "2026-12-09",
+      "last_price": 182.070007,
+      "shares": -5,
+      "strategy": "sticks",
+      "ticker": "CHTR"
     }
   ]
 }
