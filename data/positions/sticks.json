@@ -1,15 +1,15 @@
 {
   "as_of": "2026-12-10",
   "cash": 11310.260504,
-  "equity_estimate": 10288.230562441162,
-  "last_run_id": "2026-12-10_sticks_live",
+  "equity_estimate": 10282.310480348877,
+  "last_run_id": "2026-12-11_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
       "avg_cost": 270.795296,
       "entry_date": "2026-12-04",
-      "last_price": 234.570007,
+      "last_price": 231.399994,
       "shares": -3,
       "strategy": "sticks",
       "ticker": "CRWD"
@@ -17,7 +17,7 @@
     {
       "avg_cost": 473.948003,
       "entry_date": "2026-12-07",
-      "last_price": 439.119995,
+      "last_price": 439.820007,
       "shares": -2,
       "strategy": "sticks",
       "ticker": "PANW"
@@ -25,7 +25,7 @@
     {
       "avg_cost": 34.584193,
       "entry_date": "2026-12-08",
-      "last_price": 34.610001,
+      "last_price": 35.41,
       "shares": 28,
       "strategy": "sticks",
       "ticker": "TSCO"
@@ -33,7 +33,7 @@
     {
       "avg_cost": 28.559979,
       "entry_date": "2026-12-08",
-      "last_price": 31.950001,
+      "last_price": 32.02,
       "shares": 35,
       "strategy": "sticks",
       "ticker": "CPRT"
@@ -41,7 +41,7 @@
     {
       "avg_cost": 95.346695,
       "entry_date": "2026-12-08",
-      "last_price": 96.760002,
+      "last_price": 97.18,
       "shares": 10,
       "strategy": "sticks",
       "ticker": "ORCL"
@@ -49,7 +49,7 @@
     {
       "avg_cost": 180.89329,
       "entry_date": "2026-12-09",
-      "last_price": 171.389999,
+      "last_price": 173.110001,
       "shares": -5,
       "strategy": "sticks",
       "ticker": "FTNT"
@@ -57,7 +57,7 @@
     {
       "avg_cost": 409.323258,
       "entry_date": "2026-12-09",
-      "last_price": 387.269989,
+      "last_price": 398.950012,
       "shares": -2,
       "strategy": "sticks",
       "ticker": "FFIV"
@@ -65,7 +65,7 @@
     {
       "avg_cost": 113.300631,
       "entry_date": "2026-12-10",
-      "last_price": 107.940002,
+      "last_price": 109.330002,
       "shares": -8,
       "strategy": "sticks",
       "ticker": "AKAM"
