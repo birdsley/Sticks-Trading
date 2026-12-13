@@ -1,13 +1,13 @@
 {
   "title": "FOMC Statement Hawk\u2013Dove Score (NLP)",
-  "generated": "2026-10-31 17:05",
-  "source_sig": "2026-10-28",
-  "n": 9,
-  "asof": "2026-10-28",
+  "generated": "2026-12-13 04:10",
+  "source_sig": "2026-12-09",
+  "n": 10,
+  "asof": "2026-12-09",
   "method": "Finance hawk/dove lexicon over scraped FOMC statements; net = (hawk\u2212dove)/(hawk+dove) \u2208 [\u22121,+1]. FinBERT is the upgrade path.",
   "source": "federalreserve.gov FOMC statements (keyless) + SPY (yfinance).",
   "latest": {
-    "date": "2026-10-28",
+    "date": "2026-12-09",
     "net": 0.5,
     "action": "hold",
     "hawk": 6,
@@ -20,7 +20,7 @@
       "dove": 3,
       "net": 0.455,
       "action": "hold",
-      "spy": 453.7511901855469
+      "spy": 453.75115966796875
     },
     {
       "date": "2024-09-18",
@@ -28,7 +28,7 @@
       "dove": 9,
       "net": -0.636,
       "action": "cut",
-      "spy": 547.0586547851562
+      "spy": 547.05859375
     },
     {
       "date": "2024-12-18",
@@ -85,6 +85,14 @@
       "net": 0.5,
       "action": "hold",
       "spy": 772.3099975585938
+    },
+    {
+      "date": "2026-12-09",
+      "hawk": 6,
+      "dove": 2,
+      "net": 0.5,
+      "action": "hold",
+      "spy": 724.75
     }
   ],
   "lexicon": {
