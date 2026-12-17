@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-10",
-  "cash": 11310.260504,
-  "equity_estimate": 10374.080415956787,
-  "last_run_id": "2026-12-15_sticks_live",
+  "as_of": "2026-12-16",
+  "cash": 11425.864411,
+  "equity_estimate": 10330.084393147217,
+  "last_run_id": "2026-12-16_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
       "avg_cost": 270.795296,
       "entry_date": "2026-12-04",
-      "last_price": 231.75,
+      "last_price": 235.130005,
       "shares": -3,
       "strategy": "sticks",
       "ticker": "CRWD"
@@ -17,23 +17,15 @@
     {
       "avg_cost": 473.948003,
       "entry_date": "2026-12-07",
-      "last_price": 439.640015,
+      "last_price": 455.269989,
       "shares": -2,
       "strategy": "sticks",
       "ticker": "PANW"
     },
     {
-      "avg_cost": 34.584193,
-      "entry_date": "2026-12-08",
-      "last_price": 34.299999,
-      "shares": 28,
-      "strategy": "sticks",
-      "ticker": "TSCO"
-    },
-    {
       "avg_cost": 28.559979,
       "entry_date": "2026-12-08",
-      "last_price": 32.73,
+      "last_price": 32.84,
       "shares": 35,
       "strategy": "sticks",
       "ticker": "CPRT"
@@ -41,7 +33,7 @@
     {
       "avg_cost": 95.346695,
       "entry_date": "2026-12-08",
-      "last_price": 108.32,
+      "last_price": 112.419998,
       "shares": 10,
       "strategy": "sticks",
       "ticker": "ORCL"
@@ -49,23 +41,15 @@
     {
       "avg_cost": 180.89329,
       "entry_date": "2026-12-09",
-      "last_price": 171.600006,
+      "last_price": 174.130005,
       "shares": -5,
       "strategy": "sticks",
       "ticker": "FTNT"
     },
     {
-      "avg_cost": 409.323258,
-      "entry_date": "2026-12-09",
-      "last_price": 410.679993,
-      "shares": -2,
-      "strategy": "sticks",
-      "ticker": "FFIV"
-    },
-    {
       "avg_cost": 113.300631,
       "entry_date": "2026-12-10",
-      "last_price": 108.93,
+      "last_price": 110.349998,
       "shares": -8,
       "strategy": "sticks",
       "ticker": "AKAM"
