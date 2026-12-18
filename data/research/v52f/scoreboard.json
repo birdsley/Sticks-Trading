@@ -1,1 +1,1 @@
-{"generated_utc":"2026-12-17T07:38:16Z","scored":276,"first_due":"2026-12-01","latest":{"v52":{"qlike":0.2821,"rmse_vol_pts":8.68,"mape_pct":24.6},"trailing60":{"qlike":0.5072,"rmse_vol_pts":9.48,"mape_pct":25.9}}}
+{"generated_utc":"2026-12-18T06:59:57Z","scored":299,"first_due":"2026-12-01","latest":{"v52":{"qlike":0.2744,"rmse_vol_pts":8.57,"mape_pct":24.4},"trailing60":{"qlike":0.4899,"rmse_vol_pts":9.4,"mape_pct":25.9}}}
