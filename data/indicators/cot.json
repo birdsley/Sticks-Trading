@@ -1,7 +1,7 @@
 {
   "title": "CFTC Commitment of Traders \u2014 Institutional Positioning",
-  "generated": "2026-12-13 04:09",
-  "source_sig": "2026-12-08",
+  "generated": "2026-12-19 16:48",
+  "source_sig": "2026-12-16",
   "lookback_weeks": 156,
   "method": "COT Index = 156-wk percentile of net non-commercial position; Isolation Forest flags structurally stretched weeks.",
   "source": "CFTC Legacy Futures-Only report (Socrata, keyless)",
@@ -12,15 +12,15 @@
       "label": "E-mini S&P 500",
       "group": "Equity",
       "bull": "specs long = risk-on",
-      "latest_date": "2026-12-08",
-      "net": -68495,
-      "cot_index": 48.5,
-      "zscore": 0.62,
+      "latest_date": "2026-12-16",
+      "net": -46234,
+      "cot_index": 54.8,
+      "zscore": 0.84,
       "signal": "neutral",
-      "net_change_1w": -27085,
+      "net_change_1w": -8649,
       "anom_now": false,
       "n_anom": 19,
-      "weeks": 236,
+      "weeks": 238,
       "series": [
         {
           "d": "2022-06-07",
@@ -1437,6 +1437,18 @@
           "net": -68495,
           "idx": 48.5,
           "a": false
+        },
+        {
+          "d": "2026-12-14",
+          "net": -37585,
+          "idx": 57.2,
+          "a": false
+        },
+        {
+          "d": "2026-12-16",
+          "net": -46234,
+          "idx": 54.8,
+          "a": false
         }
       ]
     },
@@ -1446,15 +1458,15 @@
       "label": "Gold",
       "group": "Metals",
       "bull": "specs long = risk-off / debasement",
-      "latest_date": "2026-12-08",
-      "net": 160260,
-      "cot_index": 15.8,
-      "zscore": -0.53,
-      "signal": "stretched short",
-      "net_change_1w": 9022,
+      "latest_date": "2026-12-16",
+      "net": 168557,
+      "cot_index": 20.3,
+      "zscore": -0.38,
+      "signal": "leaning short",
+      "net_change_1w": 844,
       "anom_now": false,
       "n_anom": 19,
-      "weeks": 236,
+      "weeks": 238,
       "series": [
         {
           "d": "2022-06-07",
@@ -1574,7 +1586,7 @@
           "d": "2022-10-18",
           "net": 76956,
           "idx": 20.2,
-          "a": true
+          "a": false
         },
         {
           "d": "2022-10-25",
@@ -1880,7 +1892,7 @@
           "d": "2023-10-10",
           "net": 71433,
           "idx": 13.5,
-          "a": false
+          "a": true
         },
         {
           "d": "2023-10-17",
@@ -2871,6 +2883,18 @@
           "net": 160260,
           "idx": 15.8,
           "a": false
+        },
+        {
+          "d": "2026-12-14",
+          "net": 167713,
+          "idx": 19.8,
+          "a": false
+        },
+        {
+          "d": "2026-12-16",
+          "net": 168557,
+          "idx": 20.3,
+          "a": false
         }
       ]
     },
@@ -2880,15 +2904,15 @@
       "label": "10-Year T-Note",
       "group": "Rates",
       "bull": "specs long = duration bid / easing bets",
-      "latest_date": "2026-12-08",
-      "net": -826190,
-      "cot_index": 38.0,
-      "zscore": -0.61,
-      "signal": "leaning short",
-      "net_change_1w": 53856,
-      "anom_now": false,
+      "latest_date": "2026-12-16",
+      "net": -673617,
+      "cot_index": 56.2,
+      "zscore": 0.09,
+      "signal": "neutral",
+      "net_change_1w": 25279,
+      "anom_now": true,
       "n_anom": 19,
-      "weeks": 236,
+      "weeks": 238,
       "series": [
         {
           "d": "2022-06-07",
@@ -3566,7 +3590,7 @@
           "d": "2024-07-30",
           "net": -728470,
           "idx": 20.6,
-          "a": true
+          "a": false
         },
         {
           "d": "2024-08-06",
@@ -4298,13 +4322,25 @@
           "d": "2026-12-01",
           "net": -880046,
           "idx": 31.6,
-          "a": true
+          "a": false
         },
         {
           "d": "2026-12-08",
           "net": -826190,
           "idx": 38.0,
           "a": false
+        },
+        {
+          "d": "2026-12-14",
+          "net": -698896,
+          "idx": 53.2,
+          "a": true
+        },
+        {
+          "d": "2026-12-16",
+          "net": -673617,
+          "idx": 56.2,
+          "a": true
         }
       ]
     },
@@ -4314,15 +4350,15 @@
       "label": "US Dollar Index",
       "group": "FX",
       "bull": "specs long = USD strength",
-      "latest_date": "2026-12-08",
-      "net": 11746,
-      "cot_index": 72.3,
-      "zscore": 0.18,
-      "signal": "leaning long",
-      "net_change_1w": -756,
+      "latest_date": "2026-12-16",
+      "net": 17617,
+      "cot_index": 87.4,
+      "zscore": 0.63,
+      "signal": "stretched long",
+      "net_change_1w": 115,
       "anom_now": false,
       "n_anom": 19,
-      "weeks": 236,
+      "weeks": 238,
       "series": [
         {
           "d": "2022-06-07",
@@ -5738,6 +5774,18 @@
           "d": "2026-12-08",
           "net": 11746,
           "idx": 72.3,
+          "a": false
+        },
+        {
+          "d": "2026-12-14",
+          "net": 17502,
+          "idx": 87.1,
+          "a": false
+        },
+        {
+          "d": "2026-12-16",
+          "net": 17617,
+          "idx": 87.4,
           "a": false
         }
       ]
