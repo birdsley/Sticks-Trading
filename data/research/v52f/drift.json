@@ -1,216 +1,216 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-18",
  "window_sessions": 63,
  "thresholds": {
   "moderate": 0.1,
   "drift": 0.25
  },
  "reference": "training panel 2006-01-03 to 2026-09-30, decile bins",
- "n_drift": 8,
- "n_moderate": 9,
+ "n_drift": 7,
+ "n_moderate": 11,
  "n_out_of_range": 0,
  "out_of_range_flag": 0.1,
  "features": [
   {
    "feature": "vx_f1f2",
    "group": "term",
-   "psi": 2.8376,
+   "psi": 3.3862,
    "status": "drift",
    "out_of_range": 0.0
   },
   {
    "feature": "lvix",
    "group": "vix",
-   "psi": 1.888,
+   "psi": 1.8663,
    "status": "drift",
    "out_of_range": 0.0
   },
   {
    "feature": "lvvix",
    "group": "vix",
-   "psi": 1.5609,
+   "psi": 1.5548,
    "status": "drift",
    "out_of_range": 0.0
   },
   {
    "feature": "lvix9d",
    "group": "term",
-   "psi": 0.8474,
+   "psi": 0.8943,
    "status": "drift",
    "out_of_range": 0.0
   },
   {
    "feature": "vix3m_slope",
    "group": "term",
-   "psi": 0.4079,
+   "psi": 0.5448,
    "status": "drift",
    "out_of_range": 0.0159
   },
   {
    "feature": "liv",
    "group": "implied",
-   "psi": 0.4028,
+   "psi": 0.3974,
    "status": "drift",
    "out_of_range": 0.0018
   },
   {
    "feature": "lgk63",
    "group": "quarter",
-   "psi": 0.3894,
+   "psi": 0.3394,
    "status": "drift",
    "out_of_range": 0.0
   },
   {
    "feature": "lpk63",
    "group": "quarter",
-   "psi": 0.3112,
-   "status": "drift",
+   "psi": 0.2429,
+   "status": "moderate",
    "out_of_range": 0.0
   },
   {
    "feature": "lrv63",
    "group": "quarter",
-   "psi": 0.2186,
-   "status": "moderate",
-   "out_of_range": 0.0
-  },
-  {
-   "feature": "lup63",
-   "group": "quarter",
-   "psi": 0.2178,
+   "psi": 0.2218,
    "status": "moderate",
    "out_of_range": 0.0
   },
   {
    "feature": "lgk21",
    "group": "month",
-   "psi": 0.1706,
-   "status": "moderate",
-   "out_of_range": 0.0
-  },
-  {
-   "feature": "lrv21",
-   "group": "month",
-   "psi": 0.1639,
-   "status": "moderate",
-   "out_of_range": 0.0
-  },
-  {
-   "feature": "ldv_5_63",
-   "group": "volume",
-   "psi": 0.1392,
-   "status": "moderate",
-   "out_of_range": 0.0076
-  },
-  {
-   "feature": "ldn21",
-   "group": "month",
-   "psi": 0.1376,
-   "status": "moderate",
-   "out_of_range": 0.0069
-  },
-  {
-   "feature": "ldn63",
-   "group": "quarter",
-   "psi": 0.1146,
+   "psi": 0.2167,
    "status": "moderate",
    "out_of_range": 0.0
   },
   {
    "feature": "iv_minus_rv21",
    "group": "implied",
-   "psi": 0.1096,
+   "psi": 0.1993,
    "status": "moderate",
-   "out_of_range": 0.0176
+   "out_of_range": 0.0247
   },
   {
-   "feature": "lpk21",
+   "feature": "lup63",
+   "group": "quarter",
+   "psi": 0.1924,
+   "status": "moderate",
+   "out_of_range": 0.0
+  },
+  {
+   "feature": "lrv21",
    "group": "month",
-   "psi": 0.1057,
+   "psi": 0.1834,
+   "status": "moderate",
+   "out_of_range": 0.0
+  },
+  {
+   "feature": "ldn21",
+   "group": "month",
+   "psi": 0.1773,
+   "status": "moderate",
+   "out_of_range": 0.0083
+  },
+  {
+   "feature": "ldn63",
+   "group": "quarter",
+   "psi": 0.1332,
    "status": "moderate",
    "out_of_range": 0.0
   },
   {
    "feature": "lgap21",
    "group": "month",
-   "psi": 0.0943,
-   "status": "stable",
-   "out_of_range": 0.0097
+   "psi": 0.1297,
+   "status": "moderate",
+   "out_of_range": 0.0131
   },
   {
-   "feature": "lgk5",
-   "group": "week",
-   "psi": 0.0821,
-   "status": "stable",
+   "feature": "lpk21",
+   "group": "month",
+   "psi": 0.1238,
+   "status": "moderate",
    "out_of_range": 0.0
+  },
+  {
+   "feature": "ldv_5_63",
+   "group": "volume",
+   "psi": 0.1099,
+   "status": "moderate",
+   "out_of_range": 0.0076
   },
   {
    "feature": "lup21",
    "group": "month",
-   "psi": 0.0663,
+   "psi": 0.0773,
+   "status": "stable",
+   "out_of_range": 0.0
+  },
+  {
+   "feature": "lgk5",
+   "group": "week",
+   "psi": 0.0746,
    "status": "stable",
    "out_of_range": 0.0
   },
   {
    "feature": "lpk5",
    "group": "week",
-   "psi": 0.0635,
+   "psi": 0.0604,
    "status": "stable",
    "out_of_range": 0.0
   },
   {
    "feature": "lrv5",
    "group": "week",
-   "psi": 0.0414,
+   "psi": 0.0553,
    "status": "stable",
-   "out_of_range": 0.009
-  },
-  {
-   "feature": "lpk1",
-   "group": "week",
-   "psi": 0.0176,
-   "status": "stable",
-   "out_of_range": 0.0048
+   "out_of_range": 0.0104
   },
   {
    "feature": "ret",
    "group": "week",
-   "psi": 0.0164,
+   "psi": 0.0211,
    "status": "stable",
-   "out_of_range": 0.0283
+   "out_of_range": 0.0304
+  },
+  {
+   "feature": "fomc_days",
+   "group": "fomc",
+   "psi": 0.0207,
+   "status": "stable",
+   "out_of_range": 0.0
+  },
+  {
+   "feature": "lpk1",
+   "group": "week",
+   "psi": 0.0189,
+   "status": "stable",
+   "out_of_range": 0.0048
   },
   {
    "feature": "lgk1",
    "group": "week",
-   "psi": 0.0093,
+   "psi": 0.0139,
    "status": "stable",
    "out_of_range": 0.0048
   },
   {
    "feature": "lrv1",
    "group": "week",
-   "psi": 0.0079,
+   "psi": 0.0114,
    "status": "stable",
-   "out_of_range": 0.0297
+   "out_of_range": 0.0311
   },
   {
    "feature": "absret",
    "group": "week",
-   "psi": 0.0079,
+   "psi": 0.0114,
    "status": "stable",
    "out_of_range": 0.0138
   },
   {
-   "feature": "fomc_days",
-   "group": "fomc",
-   "psi": 0.0072,
-   "status": "stable",
-   "out_of_range": 0.0
-  },
-  {
    "feature": "fomc_n21",
    "group": "fomc",
-   "psi": 0.0016,
+   "psi": 0.0,
    "status": "stable",
    "out_of_range": 0.0
   }
