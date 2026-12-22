@@ -1,19 +1,11 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-22",
   "T10Y3M": {
-    "value": 0.56,
-    "obs_date": "2026-12-18",
-    "release_date": "2026-12-19",
+    "value": 0.57,
+    "obs_date": "2026-12-21",
+    "release_date": "2026-12-22",
     "spy_reaction": null,
     "series": [
-      {
-        "date": "2024-12-19",
-        "value": 0.22
-      },
-      {
-        "date": "2024-12-20",
-        "value": 0.18
-      },
       {
         "date": "2024-12-23",
         "value": 0.23
@@ -2001,13 +1993,17 @@
       {
         "date": "2026-12-18",
         "value": 0.56
+      },
+      {
+        "date": "2026-12-21",
+        "value": 0.57
       }
     ]
   },
   "CPIAUCSL": {
     "value": 337.196,
     "obs_date": "2026-11-01",
-    "release_date": "2026-12-19",
+    "release_date": "2026-12-22",
     "spy_reaction": null,
     "series": [
       {
@@ -2109,7 +2105,7 @@
   "GDPC1": {
     "value": 24665.201,
     "obs_date": "2026-07-01",
-    "release_date": "2026-12-19",
+    "release_date": "2026-12-22",
     "spy_reaction": null,
     "series": [
       {
@@ -2151,7 +2147,7 @@
   "PAYEMS": {
     "value": 159209.0,
     "obs_date": "2026-11-01",
-    "release_date": "2026-12-19",
+    "release_date": "2026-12-22",
     "spy_reaction": null,
     "series": [
       {
@@ -2256,22 +2252,10 @@
   },
   "DFF": {
     "value": 4.14,
-    "obs_date": "2026-12-17",
-    "release_date": "2026-12-19",
+    "obs_date": "2026-12-18",
+    "release_date": "2026-12-22",
     "spy_reaction": null,
     "series": [
-      {
-        "date": "2024-12-19",
-        "value": 4.33
-      },
-      {
-        "date": "2024-12-20",
-        "value": 4.33
-      },
-      {
-        "date": "2024-12-21",
-        "value": 4.33
-      },
       {
         "date": "2024-12-22",
         "value": 4.33
@@ -5175,13 +5159,17 @@
       {
         "date": "2026-12-17",
         "value": 4.14
+      },
+      {
+        "date": "2026-12-18",
+        "value": 4.14
       }
     ]
   },
   "UNRATE": {
     "value": 4.0,
     "obs_date": "2026-11-01",
-    "release_date": "2026-12-19",
+    "release_date": "2026-12-22",
     "spy_reaction": null,
     "series": [
       {
@@ -5280,19 +5268,11 @@
     "prior_val": 4.1
   },
   "BAMLH0A0HYM2": {
-    "value": 3.71,
-    "obs_date": "2026-12-17",
-    "release_date": "2026-12-19",
+    "value": 3.65,
+    "obs_date": "2026-12-18",
+    "release_date": "2026-12-22",
     "spy_reaction": null,
     "series": [
-      {
-        "date": "2024-12-19",
-        "value": 2.91
-      },
-      {
-        "date": "2024-12-20",
-        "value": 2.86
-      },
       {
         "date": "2024-12-23",
         "value": 2.85
@@ -7372,13 +7352,17 @@
       {
         "date": "2026-12-17",
         "value": 3.71
+      },
+      {
+        "date": "2026-12-18",
+        "value": 3.65
       }
     ]
   },
   "UMCSENT": {
     "value": 51.5,
     "obs_date": "2026-11-01",
-    "release_date": "2026-12-19",
+    "release_date": "2026-12-22",
     "spy_reaction": null,
     "series": [
       {
