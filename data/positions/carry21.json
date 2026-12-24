@@ -1,114 +1,114 @@
 {
-  "as_of": "2026-12-21",
-  "cash": 6569.519898,
-  "equity_estimate": 9495.3,
-  "last_run_id": "2026-12-21_carry21_track",
+  "as_of": "2026-12-23",
+  "cash": 6347.799989,
+  "equity_estimate": 9501.18,
+  "last_run_id": "2026-12-23_carry21_track",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
       "ticker": "DBA",
       "shares": -3,
-      "avg_cost": 25.780001,
-      "entry_date": "2026-12-21",
+      "avg_cost": 25.83,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "DBB",
       "shares": -3,
-      "avg_cost": 21.33,
-      "entry_date": "2026-12-21",
+      "avg_cost": 21.110001,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "EEM",
       "shares": -1,
-      "avg_cost": 57.540001,
-      "entry_date": "2026-12-21",
+      "avg_cost": 56.939999,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "EFA",
       "shares": -1,
-      "avg_cost": 98.629997,
-      "entry_date": "2026-12-21",
+      "avg_cost": 99.75,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "FXE",
       "shares": -4,
-      "avg_cost": 98.720001,
-      "entry_date": "2026-12-21",
+      "avg_cost": 98.510002,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "FXY",
       "shares": -5,
-      "avg_cost": 56.650002,
-      "entry_date": "2026-12-21",
+      "avg_cost": 56.59,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "HYG",
       "shares": 3,
-      "avg_cost": 76.160004,
-      "entry_date": "2026-12-21",
+      "avg_cost": 76.199997,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "IEF",
-      "shares": 4,
-      "avg_cost": 90.720001,
-      "entry_date": "2026-12-21",
+      "shares": 5,
+      "avg_cost": 90.75,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "LQD",
       "shares": 3,
-      "avg_cost": 102.970001,
-      "entry_date": "2026-12-21",
+      "avg_cost": 103.029999,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "SHY",
-      "shares": 22,
-      "avg_cost": 81.050003,
-      "entry_date": "2026-12-21",
+      "shares": 23,
+      "avg_cost": 81.080002,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "TIP",
       "shares": 4,
-      "avg_cost": 104.080002,
-      "entry_date": "2026-12-21",
+      "avg_cost": 104.239998,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "TLT",
-      "shares": 2,
-      "avg_cost": 79.980003,
-      "entry_date": "2026-12-21",
+      "shares": 3,
+      "avg_cost": 79.889999,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "UUP",
-      "shares": 18,
-      "avg_cost": 29.690001,
-      "entry_date": "2026-12-21",
+      "shares": 17,
+      "avg_cost": 29.75,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "VGK",
       "shares": -1,
-      "avg_cost": 83.540001,
-      "entry_date": "2026-12-21",
+      "avg_cost": 84.639999,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     },
     {
       "ticker": "VNQ",
       "shares": 2,
-      "avg_cost": 95.440002,
-      "entry_date": "2026-12-21",
+      "avg_cost": 96.93,
+      "entry_date": "2026-12-23",
       "strategy": "carry21"
     }
   ]
