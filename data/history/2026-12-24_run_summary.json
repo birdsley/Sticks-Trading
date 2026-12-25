@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-24",
+  "strategies_run": [
+    "sticks",
+    "markowitz",
+    "carry"
+  ],
+  "order_counts": {
+    "sticks": 7,
+    "markowitz": 0,
+    "carry": 0
+  },
+  "fill_counts": {
+    "sticks": 4,
+    "markowitz": 0,
+    "carry": 0
+  },
+  "equity": {
+    "sticks": 10230.601422839354,
+    "markowitz": 10033.164154321319,
+    "carry": 9498.22
+  },
+  "total_equity": 29761.99,
+  "total_orders": 7,
+  "total_fills": 4,
+  "elapsed_s": 159.6,
+  "errors": [],
+  "status": "ok"
+}

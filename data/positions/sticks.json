@@ -1,23 +1,15 @@
 {
-  "as_of": "2026-12-21",
-  "cash": 9572.022568,
-  "equity_estimate": 10195.852615607422,
-  "last_run_id": "2026-12-23_sticks_live",
+  "as_of": "2026-12-24",
+  "cash": 6182.37145,
+  "equity_estimate": 10230.601422839354,
+  "last_run_id": "2026-12-24_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
-      "avg_cost": 270.795296,
-      "entry_date": "2026-12-04",
-      "last_price": 257.070007,
-      "shares": -3,
-      "strategy": "sticks",
-      "ticker": "CRWD"
-    },
-    {
       "avg_cost": 28.559979,
       "entry_date": "2026-12-08",
-      "last_price": 33.830002,
+      "last_price": 34.139999,
       "shares": 35,
       "strategy": "sticks",
       "ticker": "CPRT"
@@ -25,7 +17,7 @@
     {
       "avg_cost": 95.346695,
       "entry_date": "2026-12-08",
-      "last_price": 117.82,
+      "last_price": 120.040001,
       "shares": 10,
       "strategy": "sticks",
       "ticker": "ORCL"
@@ -33,7 +25,7 @@
     {
       "avg_cost": 337.986425,
       "entry_date": "2026-12-17",
-      "last_price": 360.769989,
+      "last_price": 369.709991,
       "shares": 2,
       "strategy": "sticks",
       "ticker": "DELL"
@@ -41,7 +33,7 @@
     {
       "avg_cost": 314.259875,
       "entry_date": "2026-12-21",
-      "last_price": 302.649994,
+      "last_price": 300.940002,
       "shares": -3,
       "strategy": "sticks",
       "ticker": "JBL"
@@ -49,10 +41,34 @@
     {
       "avg_cost": 205.546019,
       "entry_date": "2026-12-21",
-      "last_price": 195.199997,
+      "last_price": 196.830002,
       "shares": -4,
       "strategy": "sticks",
       "ticker": "DDOG"
+    },
+    {
+      "avg_cost": 86.520521,
+      "entry_date": "2026-12-24",
+      "last_price": 87.459999,
+      "shares": 11,
+      "strategy": "sticks",
+      "ticker": "SNDK"
+    },
+    {
+      "avg_cost": 223.706488,
+      "entry_date": "2026-12-24",
+      "last_price": 220.350006,
+      "shares": 4,
+      "strategy": "sticks",
+      "ticker": "TER"
+    },
+    {
+      "avg_cost": 765.555534,
+      "entry_date": "2026-12-24",
+      "last_price": 760.190002,
+      "shares": 1,
+      "strategy": "sticks",
+      "ticker": "MU"
     }
   ]
 }
