@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-26",
-  "cash": 4807.175132,
-  "equity_estimate": 9550.92505,
+  "cash": 3237.885103,
+  "equity_estimate": 9546.455027,
   "last_run_id": "2026-12-26_carry_catchup",
   "open_orders": [],
   "pending_orders": [],
@@ -16,7 +16,7 @@
     {
       "avg_cost": 21.08,
       "entry_date": "2026-12-26",
-      "shares": -9,
+      "shares": -8,
       "strategy": "carry",
       "ticker": "DBB"
     },
@@ -58,14 +58,14 @@
     {
       "avg_cost": 76.370003,
       "entry_date": "2026-12-26",
-      "shares": 6,
+      "shares": 9,
       "strategy": "carry",
       "ticker": "HYG"
     },
     {
       "avg_cost": 90.730003,
       "entry_date": "2026-12-26",
-      "shares": 8,
+      "shares": 10,
       "strategy": "carry",
       "ticker": "IEF"
     },
@@ -79,14 +79,14 @@
     {
       "avg_cost": 103.040001,
       "entry_date": "2026-12-26",
-      "shares": 5,
+      "shares": 6,
       "strategy": "carry",
       "ticker": "LQD"
     },
     {
       "avg_cost": 81.129997,
       "entry_date": "2026-12-26",
-      "shares": 40,
+      "shares": 46,
       "strategy": "carry",
       "ticker": "SHY"
     },
@@ -100,21 +100,21 @@
     {
       "avg_cost": 104.120003,
       "entry_date": "2026-12-26",
-      "shares": 7,
+      "shares": 9,
       "strategy": "carry",
       "ticker": "TIP"
     },
     {
       "avg_cost": 79.669998,
       "entry_date": "2026-12-26",
-      "shares": 4,
+      "shares": 5,
       "strategy": "carry",
       "ticker": "TLT"
     },
     {
       "avg_cost": 29.68,
       "entry_date": "2026-12-26",
-      "shares": 33,
+      "shares": 35,
       "strategy": "carry",
       "ticker": "UUP"
     },
@@ -128,7 +128,7 @@
     {
       "avg_cost": 98.040001,
       "entry_date": "2026-12-26",
-      "shares": 2,
+      "shares": 4,
       "strategy": "carry",
       "ticker": "VNQ"
     }
