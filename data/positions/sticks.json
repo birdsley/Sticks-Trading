@@ -1,37 +1,23 @@
 {
-  "as_of": "2026-12-24",
-  "cash": 6182.37145,
-  "equity_estimate": 10230.601422839354,
+  "as_of": "2026-12-23",
+  "cash": 9500.691893,
+  "equity_estimate": 9606.271849054687,
   "last_run_id": "2026-12-24_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
     {
-      "avg_cost": 28.559979,
-      "entry_date": "2026-12-08",
-      "last_price": 34.139999,
-      "shares": 35,
+      "avg_cost": 371.789553,
+      "entry_atr": 19.824915473015146,
+      "entry_date": "2026-12-18",
+      "last_price": 359.769989,
+      "shares": -2,
       "strategy": "sticks",
-      "ticker": "CPRT"
-    },
-    {
-      "avg_cost": 95.346695,
-      "entry_date": "2026-12-08",
-      "last_price": 120.040001,
-      "shares": 10,
-      "strategy": "sticks",
-      "ticker": "ORCL"
-    },
-    {
-      "avg_cost": 337.986425,
-      "entry_date": "2026-12-17",
-      "last_price": 369.709991,
-      "shares": 2,
-      "strategy": "sticks",
-      "ticker": "DELL"
+      "ticker": "WDC"
     },
     {
       "avg_cost": 314.259875,
+      "entry_atr": 10.942000579833984,
       "entry_date": "2026-12-21",
       "last_price": 300.940002,
       "shares": -3,
@@ -40,6 +26,7 @@
     },
     {
       "avg_cost": 205.546019,
+      "entry_atr": 11.725899505615235,
       "entry_date": "2026-12-21",
       "last_price": 196.830002,
       "shares": -4,
@@ -47,28 +34,49 @@
       "ticker": "DDOG"
     },
     {
-      "avg_cost": 86.520521,
-      "entry_date": "2026-12-24",
-      "last_price": 87.459999,
-      "shares": 11,
+      "avg_cost": 124.422845,
+      "entry_atr": 5.292000579833984,
+      "entry_date": "2026-12-21",
+      "last_price": 120.040001,
+      "shares": -7,
       "strategy": "sticks",
-      "ticker": "SNDK"
+      "ticker": "ORCL"
     },
     {
-      "avg_cost": 223.706488,
-      "entry_date": "2026-12-24",
-      "last_price": 220.350006,
-      "shares": 4,
+      "avg_cost": 62.673842,
+      "entry_atr": 2.8819995880126954,
+      "entry_date": "2026-12-22",
+      "last_price": 63.16,
+      "shares": 14,
       "strategy": "sticks",
-      "ticker": "TER"
+      "ticker": "LEN"
     },
     {
-      "avg_cost": 765.555534,
-      "entry_date": "2026-12-24",
-      "last_price": 760.190002,
-      "shares": 1,
+      "avg_cost": 106.404433,
+      "entry_atr": 3.7630008697509765,
+      "entry_date": "2026-12-22",
+      "last_price": 107.529999,
+      "shares": 8,
       "strategy": "sticks",
-      "ticker": "MU"
+      "ticker": "HAS"
+    },
+    {
+      "avg_cost": 243.360235,
+      "entry_atr": 18.620999145507813,
+      "entry_date": "2026-12-23",
+      "last_price": 257.399994,
+      "shares": 3,
+      "strategy": "sticks",
+      "ticker": "COHR"
+    },
+    {
+      "avg_cost": 276.033084,
+      "entry_atr": 12.769500732421875,
+      "entry_date": "2026-12-23",
+      "last_price": 279.619995,
+      "shares": 3,
+      "strategy": "sticks",
+      "ticker": "CDNS"
     }
   ]
 }
