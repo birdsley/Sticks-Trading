@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-24",
-  "cash": 3819.900085,
-  "equity_estimate": 9532.01,
+  "cash": 3825.05009,
+  "equity_estimate": 9549.62,
   "last_run_id": "2026-12-24_carry21_track",
   "open_orders": [],
   "pending_orders": [],
@@ -22,7 +22,7 @@
     },
     {
       "ticker": "EEM",
-      "shares": -3,
+      "shares": -2,
       "avg_cost": 57.110001,
       "entry_date": "2026-12-24",
       "strategy": "carry21"
@@ -43,14 +43,14 @@
     },
     {
       "ticker": "FXE",
-      "shares": -8,
+      "shares": -9,
       "avg_cost": 98.870003,
       "entry_date": "2026-12-24",
       "strategy": "carry21"
     },
     {
       "ticker": "FXY",
-      "shares": -8,
+      "shares": -9,
       "avg_cost": 56.59,
       "entry_date": "2026-12-24",
       "strategy": "carry21"
@@ -85,7 +85,7 @@
     },
     {
       "ticker": "SHY",
-      "shares": 44,
+      "shares": 45,
       "avg_cost": 81.129997,
       "entry_date": "2026-12-24",
       "strategy": "carry21"
@@ -113,7 +113,7 @@
     },
     {
       "ticker": "UUP",
-      "shares": 35,
+      "shares": 36,
       "avg_cost": 29.68,
       "entry_date": "2026-12-24",
       "strategy": "carry21"

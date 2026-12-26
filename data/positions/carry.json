@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-26",
-  "cash": 3237.885103,
-  "equity_estimate": 9546.455027,
+  "cash": 3256.070601,
+  "equity_estimate": 9566.680522,
   "last_run_id": "2026-12-26_carry_catchup",
   "open_orders": [],
   "pending_orders": [],
@@ -44,21 +44,21 @@
     {
       "avg_cost": 98.870003,
       "entry_date": "2026-12-26",
-      "shares": -8,
+      "shares": -9,
       "strategy": "carry",
       "ticker": "FXE"
     },
     {
       "avg_cost": 56.59,
       "entry_date": "2026-12-26",
-      "shares": -8,
+      "shares": -9,
       "strategy": "carry",
       "ticker": "FXY"
     },
     {
       "avg_cost": 76.370003,
       "entry_date": "2026-12-26",
-      "shares": 9,
+      "shares": 10,
       "strategy": "carry",
       "ticker": "HYG"
     },
@@ -86,7 +86,7 @@
     {
       "avg_cost": 81.129997,
       "entry_date": "2026-12-26",
-      "shares": 46,
+      "shares": 47,
       "strategy": "carry",
       "ticker": "SHY"
     },
