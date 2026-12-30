@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "T10Y3M": {
-    "value": 0.54,
-    "obs_date": "2026-12-28",
-    "release_date": "2026-12-29",
+    "value": 0.6,
+    "obs_date": "2026-12-29",
+    "release_date": "2026-12-30",
     "spy_reaction": null,
     "series": [
       {
@@ -1997,13 +1997,17 @@
       {
         "date": "2026-12-28",
         "value": 0.54
+      },
+      {
+        "date": "2026-12-29",
+        "value": 0.6
       }
     ]
   },
   "CPIAUCSL": {
     "value": 337.196,
     "obs_date": "2026-11-01",
-    "release_date": "2026-12-29",
+    "release_date": "2026-12-30",
     "spy_reaction": null,
     "series": [
       {
@@ -2105,7 +2109,7 @@
   "GDPC1": {
     "value": 24663.36,
     "obs_date": "2026-07-01",
-    "release_date": "2026-12-29",
+    "release_date": "2026-12-30",
     "spy_reaction": null,
     "series": [
       {
@@ -2147,7 +2151,7 @@
   "PAYEMS": {
     "value": 159209.0,
     "obs_date": "2026-11-01",
-    "release_date": "2026-12-29",
+    "release_date": "2026-12-30",
     "spy_reaction": null,
     "series": [
       {
@@ -2252,14 +2256,10 @@
   },
   "DFF": {
     "value": 4.14,
-    "obs_date": "2026-12-25",
-    "release_date": "2026-12-29",
+    "obs_date": "2026-12-28",
+    "release_date": "2026-12-30",
     "spy_reaction": null,
     "series": [
-      {
-        "date": "2024-12-29",
-        "value": 4.33
-      },
       {
         "date": "2024-12-30",
         "value": 4.33
@@ -5163,13 +5163,25 @@
       {
         "date": "2026-12-25",
         "value": 4.14
+      },
+      {
+        "date": "2026-12-26",
+        "value": 4.14
+      },
+      {
+        "date": "2026-12-27",
+        "value": 4.14
+      },
+      {
+        "date": "2026-12-28",
+        "value": 4.14
       }
     ]
   },
   "UNRATE": {
     "value": 4.0,
     "obs_date": "2026-11-01",
-    "release_date": "2026-12-29",
+    "release_date": "2026-12-30",
     "spy_reaction": null,
     "series": [
       {
@@ -5268,9 +5280,9 @@
     "prior_val": 4.1
   },
   "BAMLH0A0HYM2": {
-    "value": 3.53,
-    "obs_date": "2026-12-24",
-    "release_date": "2026-12-29",
+    "value": 3.52,
+    "obs_date": "2026-12-28",
+    "release_date": "2026-12-30",
     "spy_reaction": null,
     "series": [
       {
@@ -7356,13 +7368,17 @@
       {
         "date": "2026-12-24",
         "value": 3.53
+      },
+      {
+        "date": "2026-12-28",
+        "value": 3.52
       }
     ]
   },
   "UMCSENT": {
     "value": 51.5,
     "obs_date": "2026-11-01",
-    "release_date": "2026-12-29",
+    "release_date": "2026-12-30",
     "spy_reaction": null,
     "series": [
       {
