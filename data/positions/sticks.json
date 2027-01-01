@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-30",
-  "cash": 10345.380226,
-  "equity_estimate": 9553.200179918456,
-  "last_run_id": "2026-12-30_sticks_live",
+  "as_of": "2026-12-31",
+  "cash": 12759.019497,
+  "equity_estimate": 9597.429508291503,
+  "last_run_id": "2026-12-31_sticks_live",
   "open_orders": [],
   "pending_orders": [],
   "positions": [
@@ -10,7 +10,7 @@
       "avg_cost": 371.789553,
       "entry_atr": 19.824915473015146,
       "entry_date": "2026-12-18",
-      "last_price": 352.820007,
+      "last_price": 346.049988,
       "shares": -2,
       "strategy": "sticks",
       "ticker": "WDC"
@@ -19,7 +19,7 @@
       "avg_cost": 314.259875,
       "entry_atr": 10.942000579833984,
       "entry_date": "2026-12-21",
-      "last_price": 293.890015,
+      "last_price": 286.920013,
       "shares": -3,
       "strategy": "sticks",
       "ticker": "JBL"
@@ -28,7 +28,7 @@
       "avg_cost": 205.546019,
       "entry_atr": 11.725899505615235,
       "entry_date": "2026-12-21",
-      "last_price": 202.440002,
+      "last_price": 200.729996,
       "shares": -4,
       "strategy": "sticks",
       "ticker": "DDOG"
@@ -37,37 +37,28 @@
       "avg_cost": 124.422845,
       "entry_atr": 5.292000579833984,
       "entry_date": "2026-12-21",
-      "last_price": 113.419998,
+      "last_price": 111.040001,
       "shares": -7,
       "strategy": "sticks",
       "ticker": "ORCL"
     },
     {
-      "avg_cost": 62.673842,
-      "entry_atr": 2.8819995880126954,
-      "entry_date": "2026-12-22",
-      "last_price": 60.630001,
-      "shares": 14,
-      "strategy": "sticks",
-      "ticker": "LEN"
-    },
-    {
       "avg_cost": 243.360235,
       "entry_atr": 18.620999145507813,
       "entry_date": "2026-12-23",
-      "last_price": 244.520004,
+      "last_price": 239.460007,
       "shares": 3,
       "strategy": "sticks",
       "ticker": "COHR"
     },
     {
-      "avg_cost": 276.033084,
-      "entry_atr": 12.769500732421875,
-      "entry_date": "2026-12-23",
-      "last_price": 272.149994,
-      "shares": 3,
+      "avg_cost": 253.362515,
+      "entry_atr": 13.328999328613282,
+      "entry_date": "2026-12-31",
+      "last_price": 248.970001,
+      "shares": -3,
       "strategy": "sticks",
-      "ticker": "CDNS"
+      "ticker": "OKTA"
     }
   ]
 }
