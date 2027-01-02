@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-31",
-  "cash": 8128.909998,
+  "cash": 8176.579998,
   "equity_estimate": 9527.09,
   "last_run_id": "2026-12-31_carry21_track",
   "open_orders": [],
@@ -92,14 +92,14 @@
     },
     {
       "ticker": "TLT",
-      "shares": 2,
+      "shares": 1,
       "avg_cost": 77.790001,
       "entry_date": "2026-12-31",
       "strategy": "carry21"
     },
     {
       "ticker": "UUP",
-      "shares": 19,
+      "shares": 20,
       "avg_cost": 30.120001,
       "entry_date": "2026-12-31",
       "strategy": "carry21"
